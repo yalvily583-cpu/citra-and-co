@@ -1,0 +1,975 @@
+/* ==========================================================================
+   Citra & Co. — Custom Styling (Pure CSS3)
+   Cleanly indented and structured for Evaluation
+   ========================================================================== */
+
+/* 1. Global Variables & Base Styles */
+:root {
+  --orange: #f28b3b;
+  --orange-dark: #e87928;
+  --cream: #f4f1ec;
+  --pale: #edf1f3;
+  --ink: #393632;
+  --muted: #9a9690;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  color: var(--ink);
+  background: #e9e8e5;
+}
+
+.page-shell {
+  max-width: 1120px;
+  margin: 24px auto;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+}
+
+/* Typography Headings */
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.25;
+  letter-spacing: 2px;
+  margin: 9px 0 0;
+  color: #34312e;
+}
+
+h1 span,
+.benefit-intro h2 span,
+.journal-copy h2 span {
+  color: var(--orange);
+}
+
+.eyebrow {
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+/* General Button */
+.button {
+  display: inline-block;
+  background: var(--orange);
+  color: white;
+  text-decoration: none;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  padding: 13px 23px;
+  border: 0;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button:hover,
+.newsletter-form button:hover {
+  background: var(--orange-dark);
+}
+
+/* ================= 1. HEADER & NAVIGATION ================= */
+.site-header {
+  height: 76px;
+  padding: 0 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  min-width: 110px;
+}
+
+.brand-mark {
+  background: var(--orange);
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  padding: 8px 11px;
+}
+
+.brand-name {
+  font: 600 10px/1.3 Georgia, serif;
+  letter-spacing: 1px;
+}
+
+.brand-name small {
+  color: var(--orange);
+}
+
+.desktop-nav,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.desktop-nav a,
+.header-actions a,
+.site-footer a {
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #777;
+  transition: color 0.2s ease;
+}
+
+.desktop-nav a:hover,
+.site-footer a:hover {
+  color: var(--orange);
+}
+
+.bag {
+  border: 1px solid #f1d3bd;
+  border-radius: 20px;
+  padding: 7px 12px;
+  color: var(--orange) !important;
+}
+
+.hero-heading {
+  padding: 22px 5.5% 20px;
+  background: #fff;
+}
+
+/* ================= 2. HERO / SIGNATURE COLLECTION ================= */
+.hero {
+  background: var(--cream);
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  min-height: 310px;
+  padding: 35px 5.5% 22px;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 390px;
+}
+
+.hero-copy > p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #85817b;
+}
+
+.season {
+  font-size: 9px !important;
+  letter-spacing: 1.7px;
+  color: var(--orange) !important;
+  font-weight: 700;
+  margin: 13px 0;
+}
+
+.hero-copy h2 {
+  font-size: 16px;
+  letter-spacing: 1.2px;
+  margin: 20px 0 9px;
+}
+
+.rating {
+  font-size: 11px;
+  color: #aaa;
+}
+
+.rating span {
+  color: var(--orange);
+  letter-spacing: 2px;
+}
+
+.rating small {
+  margin-left: 8px;
+}
+
+.hero-copy .button {
+  margin-top: 15px;
+}
+
+.hero-art {
+  width: 100%;
+  align-self: end;
+}
+
+.hero-art svg {
+  display: block;
+  width: 100%;
+  max-height: 290px;
+}
+
+/* ================= 3. STATS & TESTIMONIAL BAR ================= */
+.proof-strip {
+  display: grid;
+  grid-template-columns: 34% 66%;
+  min-height: 92px;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: #f6f7f8;
+  padding: 15px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stats strong {
+  font: 600 23px Georgia;
+  color: var(--orange);
+}
+
+.stats small,
+.benefit-card small {
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  color: #999;
+}
+
+.quote {
+  background: #fa994c;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 15px 5%;
+  gap: 15px;
+}
+
+.quote > span {
+  font: 40px Georgia;
+  opacity: 0.7;
+}
+
+.quote p {
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+  flex: 1;
+}
+
+.quote p small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  margin-top: 6px;
+}
+
+.quote-controls {
+  font-size: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 7px;
+}
+
+/* ================= 4. FEATURE GRID (COLLECTIONS) ================= */
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  margin-top: 50px;
+  min-height: 220px;
+}
+
+.citrus-tile {
+  background: var(--pale);
+  display: grid;
+  place-items: center;
+}
+
+.citrus-tile svg {
+  width: 80%;
+  max-width: 280px;
+}
+
+.ritual-tile {
+  background: #f7f8f8;
+  text-align: center;
+  padding: 24px 18px;
+}
+
+.ritual-tile > p:not(.season) {
+  font-size: 11px;
+  color: #888;
+}
+
+.ritual-products {
+  height: 78px;
+  background: white;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 14px;
+  margin: 16px 0 7px;
+  padding-bottom: 14px;
+}
+
+.cup {
+  height: 30px;
+  width: 18px;
+  background: #e8e4de;
+  border-radius: 3px;
+}
+
+.dish {
+  width: 43px;
+  height: 16px;
+  background: #f0ede8;
+  border-radius: 0 0 30px 30px;
+}
+
+.candle {
+  height: 43px;
+  width: 20px;
+  background: #efb69c;
+  border-radius: 3px;
+}
+
+.ritual-tile > small {
+  font-size: 8px;
+  color: #aaa;
+  letter-spacing: 1px;
+}
+
+.dots {
+  color: var(--orange);
+  margin-top: 12px;
+  font-size: 10px;
+}
+
+.fresh-tile {
+  background: #fa9b50;
+  padding: 20px 24px;
+  position: relative;
+}
+
+.fresh-tile .season {
+  color: white !important;
+}
+
+.big-orange {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 12px auto;
+  background: radial-gradient(circle at 35% 28%, #ffbf75 0, #f99b48 30%, #e87524 78%, #ce641d 100%);
+  box-shadow: inset -10px -12px 20px rgba(185, 86, 29, 0.19), 0 15px 20px rgba(185, 86, 29, 0.15);
+  position: relative;
+}
+
+.big-orange span {
+  position: absolute;
+  width: 18px;
+  height: 9px;
+  background: #63814e;
+  top: -4px;
+  left: 54%;
+  border-radius: 100% 0;
+}
+
+.tile-controls {
+  color: white;
+  font-size: 12px;
+}
+
+/* ================= 5. BENEFITS (CRAFTED SLOWLY) ================= */
+.benefits {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 38px 5.5%;
+}
+
+.benefit-intro h2 {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px;
+}
+
+.benefit-intro p {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #888;
+  max-width: 270px;
+}
+
+.benefit-intro > small {
+  font-size: 9px;
+  color: #aaa;
+  font-style: italic;
+}
+
+.benefit-card {
+  border: 1px solid #eee;
+  text-align: center;
+  padding: 18px 8px;
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+}
+
+.benefit-card strong {
+  font: 600 22px Georgia;
+  color: var(--orange);
+}
+
+.benefit-card span {
+  font-size: 9px;
+  color: #aaa;
+}
+
+/* ================= 6. PRODUCT SHOWCASE ================= */
+.product-showcase {
+  background: var(--pale);
+  padding: 30px 5.5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  min-height: 290px;
+}
+
+.product-still-life {
+  height: 230px;
+  position: relative;
+}
+
+.tag {
+  position: absolute;
+  top: 0;
+  background: white;
+  padding: 5px 9px;
+  font-size: 8px;
+  color: #999;
+}
+
+.tag-one { left: 7%; }
+.tag-two { left: 55%; }
+
+.fruit-bowl {
+  position: absolute;
+  left: 7%;
+  bottom: 28px;
+  width: 170px;
+  height: 120px;
+}
+
+.bowl-fruits {
+  position: absolute;
+  top: 0;
+  left: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  width: 145px;
+  height: 55px;
+}
+
+.bowl-fruits i {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #ffb05c, #e97522 70%);
+  margin-left: -9px;
+}
+
+.bowl {
+  position: absolute;
+  bottom: 0;
+  width: 170px;
+  height: 75px;
+  background: linear-gradient(#fff, #e7e4df);
+  border-radius: 8px 8px 80px 80px;
+  box-shadow: 0 8px 10px rgba(169, 176, 178, 0.2);
+}
+
+.single-fruit {
+  position: absolute;
+  left: 42%;
+  bottom: 42px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #ffb25c, #e97925 75%);
+}
+
+.mini-vase {
+  position: absolute;
+  right: 15%;
+  bottom: 48px;
+  width: 55px;
+  height: 75px;
+  background: #fff;
+  border-radius: 3px;
+  box-shadow: 0 8px 15px rgba(170, 170, 170, 0.27);
+}
+
+.mini-vase i {
+  position: absolute;
+  top: -42px;
+  left: 18px;
+  width: 5px;
+  height: 49px;
+  background: #c9a46e;
+  transform: rotate(-8deg);
+}
+
+.mini-vase i + i {
+  left: 31px;
+  transform: rotate(9deg);
+}
+
+.leaf-sprig {
+  position: absolute;
+  right: 3%;
+  bottom: 48px;
+  width: 45px;
+  height: 50px;
+  border-left: 3px solid #71855c;
+  transform: rotate(25deg);
+}
+
+.product-card {
+  background: #fff;
+  padding: 20px 24px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  position: relative;
+  max-width: 430px;
+  width: 100%;
+  justify-self: center;
+}
+
+.product-card-top {
+  display: flex;
+  justify-content: space-between;
+  color: var(--orange);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.product-card h2 {
+  font-size: 17px;
+  margin: 8px 0;
+}
+
+.vase-preview {
+  height: 105px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+}
+
+.mini-amber-vase {
+  width: 67px;
+  height: 82px;
+  background: #f1c7a9;
+  border-radius: 48% 48% 42% 42%;
+  position: relative;
+}
+
+.mini-amber-vase:before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 27px;
+  width: 14px;
+  height: 16px;
+  background: #c18a5d;
+}
+
+.swatches {
+  position: absolute;
+  right: 14px;
+  top: 76px;
+  display: grid;
+  gap: 6px;
+}
+
+.swatches i {
+  width: 17px;
+  height: 20px;
+  background: #f4d2bd;
+  border-radius: 3px;
+}
+
+.swatches i:nth-child(2) { background: #f2b995; }
+.swatches i:nth-child(3) { background: #e9eef0; }
+.swatches i:nth-child(4) { background: #f8c9a6; }
+
+.product-card > p {
+  font-size: 9px;
+  color: #999;
+  line-height: 1.6;
+}
+
+.product-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-actions > a:first-child {
+  font-size: 9px;
+  color: var(--orange);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.product-actions .button {
+  padding: 10px 15px;
+}
+
+/* ================= 7. JOURNAL & SHOP THE LOOK ================= */
+.journal-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 0.8fr;
+  gap: 26px;
+  padding: 36px 3.5%;
+}
+
+.journal-promo {
+  background: #fa9b50;
+  color: white;
+  padding: 28px 30px;
+}
+
+.journal-promo h2 {
+  font-size: 21px;
+  letter-spacing: 1.5px;
+  line-height: 1.4;
+}
+
+.journal-promo p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.journal-promo a {
+  display: inline-block;
+  color: white;
+  font-size: 9px;
+  letter-spacing: 1px;
+  margin: 12px 15px 0 0;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  padding-bottom: 4px;
+}
+
+.journal-copy {
+  padding: 10px 0;
+}
+
+.journal-copy > small,
+.look-card > h3 {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #aaa;
+}
+
+.journal-copy h2 {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.journal-copy p {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #888;
+}
+
+.journal-copy h3 {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.look-card {
+  background: var(--pale);
+  padding: 18px;
+  text-align: center;
+}
+
+.look-card > h3 {
+  color: var(--orange);
+  margin: 0 0 14px;
+}
+
+.look-inner {
+  background: white;
+  padding: 15px;
+  text-align: left;
+  position: relative;
+}
+
+.look-inner > small {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #999;
+}
+
+.look-inner > b {
+  float: right;
+  background: var(--orange);
+  color: white;
+  font-size: 10px;
+  padding: 5px;
+}
+
+.look-objects {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.look-objects i:first-child {
+  width: 18px;
+  height: 52px;
+  background: #e9e5de;
+  border-radius: 4px;
+}
+
+.look-objects i:nth-child(2) {
+  width: 28px;
+  height: 28px;
+  background: radial-gradient(circle at 30% 25%, #ffb66d, #e87a27);
+  border-radius: 50%;
+}
+
+.look-objects i:nth-child(3) {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  border: 7px solid #f28b3b;
+  outline: 2px solid #ffd6ad;
+}
+
+/* ================= 8. STUDIO & NEWSLETTER ================= */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 55px;
+  padding: 20px 5.5% 40px;
+  align-items: center;
+}
+
+.studio-copy h2 {
+  font-size: 18px;
+  color: var(--orange);
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+}
+
+.studio-copy > small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #aaa;
+}
+
+.studio-copy p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: #888;
+  max-width: 340px;
+  margin: 16px 0;
+}
+
+.newsletter {
+  background: var(--pale);
+  padding: 25px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.newsletter > div:first-child {
+  flex: 1;
+}
+
+.newsletter small {
+  font-size: 9px;
+  color: var(--orange);
+  letter-spacing: 1.5px;
+}
+
+.newsletter h2 {
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.newsletter p {
+  font-size: 10px;
+  color: #999;
+}
+
+.newsletter-form {
+  display: flex;
+  margin-top: 15px;
+}
+
+.newsletter-form input {
+  border: 1px solid #eee;
+  padding: 11px 12px;
+  min-width: 0;
+  flex: 1;
+  font: 10px "DM Sans", sans-serif;
+  outline: none;
+}
+
+.newsletter-form button {
+  border: 0;
+  background: var(--orange);
+  color: white;
+  font-size: 9px;
+  letter-spacing: 1px;
+  padding: 0 18px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.line-flower {
+  font-size: 64px;
+  color: var(--orange);
+  font-family: Georgia, serif;
+  font-weight: 200;
+}
+
+.form-message {
+  margin-bottom: 0;
+}
+
+/* ================= 9. FOOTER ================= */
+.site-footer {
+  border-top: 1px solid #eee;
+  padding: 18px 5.5%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #aaa;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+.site-footer div {
+  display: flex;
+  gap: 22px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ================= RESPONSIVE MEDIA QUERIES ================= */
+@media (max-width: 850px) {
+  .desktop-nav { gap: 10px; }
+  .desktop-nav a, .header-actions a { font-size: 8px; }
+  .site-header { padding: 0 4%; }
+  .hero { padding-left: 4%; padding-right: 4%; }
+  .journal-grid { gap: 14px; }
+  .bottom-grid { gap: 25px; }
+}
+
+@media (max-width: 650px) {
+  .page-shell { 
+    margin: 0; 
+  }
+
+  /* --- NAVBAR FIX FOR MOBILE --- */
+  .site-header { 
+    height: auto; /* Fixed height-ஐ நீக்கிவிட்டோம் */
+    padding: 16px 5%;
+    flex-wrap: wrap; /* அடுத்த வரிக்கு மடிய அனுமதிக்கும் */
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .brand {
+    order: 1; /* முதல் வரிசையில் இடதுபுறம் லோகோ */
+  }
+
+  .header-actions { 
+    order: 2; /* முதல் வரிசையில் வலதுபுறம் Sign in & Bag */
+    display: flex; 
+    align-items: center;
+    gap: 12px; 
+  }
+
+  .desktop-nav {
+    order: 3; /* இரண்டாவது வரிசையில் முழு அகலத்திற்கு மெனு */
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #f0eae3; /* மெல்லிய பிரிப்புக் கோடு */
+  }
+
+  .desktop-nav a { 
+    font-size: 8.5px; 
+    font-weight: 600;
+  }
+
+  .header-actions a { 
+    font-size: 8.5px; 
+  }
+
+  /* --- REST OF MOBILE STYLING --- */
+  .hero-heading { padding: 22px 6%; }
+  .hero { grid-template-columns: 1fr; padding: 25px 6% 5px; }
+  .hero-copy { max-width: none; }
+  .hero-art { max-width: 440px; margin: 0 auto; }
+  .proof-strip { grid-template-columns: 1fr; }
+  .stats { min-height: 85px; }
+  .quote { min-height: 85px; }
+  .feature-grid { grid-template-columns: 1fr; margin-top: 28px; }
+  .citrus-tile { min-height: 190px; }
+  .ritual-tile { min-height: 205px; }
+  .fresh-tile { min-height: 205px; }
+  .big-orange { width: 115px; height: 115px; }
+  .benefits { grid-template-columns: 1fr 1fr; padding: 30px 6%; }
+  .benefit-intro { grid-column: 1 / -1; }
+  .product-showcase { grid-template-columns: 1fr; padding: 25px 6%; gap: 12px; }
+  .product-still-life { height: 210px; }
+  .product-card { max-width: 460px; }
+  .journal-grid { grid-template-columns: 1fr; padding: 28px 6%; gap: 18px; }
+  .journal-promo { min-height: 210px; }
+  .look-card { max-width: 360px; width: 100%; justify-self: center; }
+  .bottom-grid { grid-template-columns: 1fr; padding: 15px 6% 30px; gap: 25px; }
+  .newsletter { padding: 20px; }
+  .site-footer { flex-direction: column; align-items: center; text-align: center; }
+  .site-footer div { gap: 16px; }
+}
